@@ -9,7 +9,7 @@ jvmTarget = "17"
 agp = "9.5.1"
 kotlin = "2.4.21"
 dokka = "2.3.0"
-spotless = "8.11.0"
+spotless = "8.12.0"
 ktlint = "1.8.0"
 bcv = "0.18.2"
 
